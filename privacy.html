@@ -158,10 +158,15 @@
 
     <footer id="footer" style="transform: translatey(100px)">
         <div class="center">
-            <p class="copyrights">Copyright © 2023 <a href="https://www.github.com/C4PISTRANO"><B>C4PISTRANO</B></a>.
-                Todos os direitos reservados.</p>
-        </div>
-    </footer>
+        <p class="copyrights">Copyright © 2022–<span id="current-year"></span> <a href="https://www.github.com/C4PISTRANO" title="GitHub C4PISTRANO"
+                target="_blank"><b>C4PISTRANO</b></a>.
+            Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+<script>
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+</script>
 
     <script src="./src/js/script.js"></script>
 </body>
